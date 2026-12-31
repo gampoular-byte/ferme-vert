@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Commander - Ferme Verte</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header><div class="nav"><div class="logo">🌾 Ferme <span>Verte</span></div>
+<nav><ul>
+<li><a href="../index.html">Accueil</a></li>
+<li><a href="produits.html">Produits</a></li>
+<li><a href="ferme.html">La Ferme</a></li>
+<li><a href="commander.html" class="actif">Commander</a></li>
+</ul></nav></div></header>
+
+<main class="container">
+<h2>Passer une Commande</h2>
+<p style="text-align:center;margin-bottom:20px">Remplis le formulaire, nous te rappelons pour confirmer la livraison.</p>
+<form action="merci.html" method="GET">
+<label for="nom">Nom complet *</label>
+<input type="text" id="nom" name="nom" placeholder="Ex : Jean Mvou" required>
+
+<label for="email">Adresse e-mail *</label>
+<input type="email" id="email" name="email" placeholder="exemple@gmail.com" required>
+
+<label for="tel">Numéro de téléphone *</label>
+<input type="tel" id="tel" name="tel" placeholder="+242 06 000 00 00" required>
+
+<label for="produit">Produit souhaité *</label>
+<select id="produit" name="produit" required>
+<option value="">-- Choisir un produit --</option>
+<option value="Manioc">Manioc - 500 FCFA/kg</option>
+<option value="Gombo">Gombo - 700 FCFA/kg</option>
+<option value="Tomates">Tomates - 800 FCFA/kg</option>
+<option value="Mais">Maïs - 600 FCFA/kg</option>
+<option value="Bananes">Bananes - 400 FCFA/kg</option>
+<option value="Patate douce">Patate Douce - 650 FCFA/kg</option>
+</select>
+
+<label for="quantite">Quantité (en kg) *</label>
+<input type="number" id="quantite" name="quantite" min="1" max="100" placeholder="Ex : 5" required>
+
+<label for="date">Date souhaitée *</label>
+<input type="date" id="date" name="date" required>
+
+<label for="quartier">Quartier de livraison *</label>
+<select id="quartier" name="quartier" required>
+<option value="">-- Choisir le quartier --</option>
+<option>Mfilou</option><option>Makelekele</option><option>Bacongo</option><option>Poto-Poto</option><option>Ouenzé</option><option>Talangaï</option><option>Moungali</option><option>Autre</option>
+</select>
+
+<label>Mode de livraison</label>
+<div style="display:flex;gap:15px;flex-wrap:wrap">
+<label style="font-weight:normal"><input type="radio" name="livraison" value="Livraison" checked style="width:auto"> Livraison à domicile</label>
+<label style="font-weight:normal"><input type="radio" name="livraison" value="Retrait" style="width:auto"> Retrait à la ferme</label>
+</div>
+
+<label for="message">Message / Précisions</label>
+<textarea id="message" name="message" rows="3" placeholder="Ex : Je veux des tomates bien rouges..."></textarea>
+
+<button type="submit" class="btn">Envoyer ma commande</button>
+</form>
+</main>
+<footer><p>© 2026 Ferme Verte du Congo</p></footer>
+</body>
+</html>
